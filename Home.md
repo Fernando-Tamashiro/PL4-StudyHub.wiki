@@ -16,9 +16,9 @@ Autenticação: Firebase Authentication
 
 Hospedagem: Vercel
 
-Documentação do Projeto
+# Documentação do Projeto
 
-1. Apresentação do Projeto
+## 1. Apresentação do Projeto
 
 O StudyHub visa facilitar a organização dos estudos por meio de uma interface intuitiva e ferramentas que auxiliam na gestão de tempo e conteúdos. A motivação para a criação deste projeto surgiu da dificuldade que muitos estudantes enfrentam ao tentar manter um cronograma eficiente.
 
